@@ -1,0 +1,28 @@
+{
+  "name": "agentmap",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Run a team of AI agents on free models and watch them work on a map.",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server/index.ts",
+    "build": "vite build",
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.ts\""
+  },
+  "dependencies": {
+    "@xyflow/react": "13.1.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^6",
+    "typescript": "^7",
+    "vite": "^8"
+  }
+}
