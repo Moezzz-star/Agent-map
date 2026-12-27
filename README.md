@@ -1,8 +1,9 @@
 # AgentMap
 
 Run a team of AI agents on free models. Watch what each one does on a map, answer them when they need you, and review every file change before it touches your project.
-
-![A finished team with its proposed changes](docs/map.png)
+ 
+## Demo
+[![Watch the AgentMap demo](https://img.youtube.com/vi/ClG0uJXvU-s/hqdefault.jpg)](https://www.youtube.com/watch?v=ClG0uJXvU-s)
 
 ## What it does
 - **Plan a team, then edit it.** A planner proposes agents. Rename them, rewrite their tasks, pick a model for each, and drag links to set who waits for whom. Or build the team yourself.
@@ -64,14 +65,4 @@ flowchart LR
 | `src/server/project.ts` | Copies, diffs, apply |
 | `src/web/` | The interface |
 
-## Limits
-- One user, on one computer.
-- Agents in a team share one copy, so give parallel agents separate files.
-- Projects up to 3000 files and 40 MB. Files over 1 MB are not copied.
-- Small free tiers make large tasks slow, because the app waits and retries.
 
-## Upgrading from the first version
-Version 1.0 stores missions in `data/`. Tasks from the earlier `agentmap.db` are not imported.
-
-## Inspiration
-Inspired by [Agentic Crafting Table](https://github.com/pelzerim/agentic-crafting-table) by Immanuel Pelzer.
