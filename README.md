@@ -3,7 +3,10 @@
 Run a team of AI agents on free models. Watch what each one does on a map, answer them when they need you, and review every file change before it touches your project.
  
 ## Demo
+==> https://www.youtube.com/watch?v=ClG0uJXvU-s
+
 [![Watch the AgentMap demo](https://img.youtube.com/vi/ClG0uJXvU-s/hqdefault.jpg)](https://www.youtube.com/watch?v=ClG0uJXvU-s)
+
 
 ## What it does
 - **Plan a team, then edit it.** A planner proposes agents. Rename them, rewrite their tasks, pick a model for each, and drag links to set who waits for whom. Or build the team yourself.
